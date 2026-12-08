@@ -1,0 +1,24 @@
+{
+  "dataset": "MetaQA Movie Knowledge Graph",
+  "total_entities": 43234,
+  "total_directed_edges": 269482,
+  "supported_relations": [
+    "directed_by",
+    "has_genre",
+    "has_imdb_rating",
+    "has_imdb_votes",
+    "has_tags",
+    "in_language",
+    "release_year",
+    "starred_actors",
+    "written_by"
+  ],
+  "release_year_range": "1909 to 2015",
+  "explicit_limitations": [
+    "No box office gross, budget, or financial data",
+    "No Rotten Tomatoes, IMDb, or numerical review scores",
+    "No streaming platform availability (Netflix, Hulu, Prime)",
+    "No plot summaries or character descriptions",
+    "No movies released after 2016"
+  ]
+}
